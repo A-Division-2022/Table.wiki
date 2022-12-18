@@ -1,1 +1,1 @@
-Welcome to the Table wiki!
+Welcome to the **A5** wiki!
