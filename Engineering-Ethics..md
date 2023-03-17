@@ -1,9 +1,11 @@
 # Ethical Dilemma
 1.)
 
+![20230130_110937](https://user-images.githubusercontent.com/119986009/225786985-9de0cd52-5f0f-4231-9a70-dd9a78eedc7b.jpg)
 
 
 Ans >
+![20230130_110945](https://user-images.githubusercontent.com/119986009/225787001-d85df300-ace8-4769-93a5-4246a7ad0ca5.jpg)
 
 
 
